@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artur Barreto | Dev Web & Gestão Ágil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="#" class="logo">Artur<span>.dev</span></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#metodologia">Como Trabalho</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato" class="btn-nav">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Seção Hero -->
+    <section class="hero">
+        <div class="container">
+            <span class="badge">Desenvolvimento Web & Métodos Ágeis</span>
+            <h1>Transformando requisitos de negócio em entregas digitais eficientes.</h1>
+            <p>Desenvolvedor iniciante com foco em organização de fluxo, gestão de projetos e construção de soluções web limpas e escaláveis.</p>
+            <div class="hero-actions">
+                <a href="#projetos" class="btn-primary">Ver Estudos de Caso</a>
+                <a href="#metodologia" class="btn-secondary">Meu Processo Ágil</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Mim -->
+    <section id="sobre" class="section">
+        <div class="container about-grid">
+            <div>
+                <h2>Sobre Mim</h2>
+                <p class="section-subtitle">Unindo visão técnica de desenvolvimento com organização ágil de entregas.</p>
+                <p>Sou estudante de Análise e Desenvolvimento de Sistemas e apaixonado por estruturar processos que funcionam. Minha experiência prática une resolução de problemas técnicos sob pressão, liderança de equipes em projetos acadêmicos e foco na experiência do usuário final.</p>
+                <p style="margin-top: 12px;">Busco oportunidades para atuar na ponte entre negócio e tecnologia — seja desenvolvendo soluções web limpas ou facilitando ritos e fluxos ágeis com Scrum e Kanban.</p>
+            </div>
+            <div class="skills-box">
+                <h3>Competências & Ferramentas</h3>
+                <div class="skills-tags">
+                    <span class="skill-tag">Scrum & Kanban</span>
+                    <span class="skill-tag">Histórias de Usuário</span>
+                    <span class="skill-tag">Gestão de Backlog</span>
+                    <span class="skill-tag">HTML5 & CSS3</span>
+                    <span class="skill-tag">JavaScript (ES6+)</span>
+                    <span class="skill-tag">Java & SQL</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">UX/UI Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Metodologia -->
+    <section id="metodologia" class="section bg-alt">
+        <div class="container">
+            <h2>Como eu conduzo um projeto</h2>
+            <p class="section-subtitle">Mais do que escrever código, foco em previsibilidade e entrega de valor.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>01. Discovery & Escopo</h3>
+                    <p>Levantamento de requisitos, definição de MVP e quebra de tarefas em histórias de usuário claras.</p>
+                </div>
+                <div class="card">
+                    <h3>02. Execução & Sprints</h3>
+                    <p>Desenvolvimento iterativo utilizando quadros Kanban, versionamento organizado e foco em código limpo.</p>
+                </div>
+                <div class="card">
+                    <h3>03. Entrega & Feedback</h3>
+                    <p>Validação contínua com foco na experiência do usuário final e melhoria constante do produto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos (Estudos de Caso Reais) -->
+    <section id="projetos" class="section">
+        <div class="container">
+            <h2>Projetos & Estudos de Caso</h2>
+            <p class="section-subtitle">Clique nos cards para explorar o problema de negócio, a organização ágil e a solução técnica.</p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+                <button class="filter-btn" data-filter="gestao">Gestão & Produto</button>
+            </div>
+
+            <div class="grid-3" id="projetos-grid">
+                <!-- Projeto 1: Atacamix -->
+                <article class="project-card" data-category="dev">
+                    <span class="tag">Back-end & Banco de Dados</span>
+                    <h3>Atacamix — Gestão de Estoque</h3>
+                    <p>Sistema completo para controle de inventário, movimentações e organização operacional desenvolvido em equipe.</p>
+                    <button class="btn-link open-modal" data-project="atacamix">Ver Estudo de Caso →</button>
+                </article>
+
+                <!-- Projeto 2: PrevImagem -->
+                <article class="project-card" data-category="gestao">
+                    <span class="tag">Produto & Experiência (UX)</span>
+                    <h3>PrevImagem — Triagem & Agendamento</h3>
+                    <p>Interface digital voltada para fluxo de atendimento clínico, agendamento e conformidade com consentimento de dados.</p>
+                    <button class="btn-link open-modal" data-project="previmagem">Ver Estudo de Caso →</button>
+                </article>
+
+                <!-- Projeto 3: Jontflix -->
+                <article class="project-card" data-category="dev">
+                    <span class="tag">Front-end Web</span>
+                    <h3>Jontflix — Catálogo de Streaming</h3>
+                    <p>Aplicação web interativa construída com foco em arquitetura limpa, separação de responsabilidades e UI responsiva.</p>
+                    <button class="btn-link open-modal" data-project="jontflix">Ver Estudo de Caso →</button>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="contato" class="footer">
+    <div class="container">
+        <h2>Vamos conversar sobre projetos?</h2>
+        <p>Aberto a oportunidades como Desenvolvedor Júnior, PO ou Scrum Master.</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/artur-miguel-barreto-646552206/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/ArturBarreto943" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:migueljoventino@gmail.com">E-mail</a>
+            <a href="https://wa.me/5581986278775" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Modal de Detalhes do Projeto -->
+<div id="project-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content">
+        <button id="close-modal" class="modal-close" aria-label="Fechar modal">&times;</button>
+        <span id="modal-tag" class="tag">Categoria</span>
+        <h2 id="modal-title">Título do Projeto</h2>
+
+        <div class="modal-body">
+            <div class="modal-block">
+                <h4> O Problema</h4>
+                <p id="modal-problem"></p>
+            </div>
+            <div class="modal-block">
+                <h4> Papel & Gestão Ágil</h4>
+                <p id="modal-agile"></p>
+            </div>
+            <div class="modal-block">
+                <h4> Solução Técnica & Resultado</h4>
+                <p id="modal-solution"></p>
+            </div>
+            <div class="modal-block" style="margin-top: 8px;">
+                <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-block; font-size: 0.9rem; padding: 10px 18px;">Acessar Repositório no GitHub ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
